@@ -168,7 +168,7 @@ filter    | false    | map          | Filtering condition for event |
   service | false    | string       |   Service name for filter     | Will filter by service name in consul catalog
   tag     | false    | string       |   Tag name for filter         | Will filter by tag name in consul catalog
 
-service or tag format follow the "consul event":https://www.consul.io/docs/agent/http/event.html
+service or tag format follow the [consul event](https://www.consul.io/docs/agent/http/event.html)
 
 ### ex.
 ```
