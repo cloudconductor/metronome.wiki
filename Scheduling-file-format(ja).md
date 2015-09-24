@@ -72,11 +72,11 @@ consulイベントを受信した際の処理の流れを記述します。実�
 ### 例
 以下の順番で処理を行います。
 
-1. DBサーバ全てでregister_tag (Primary / Standbyの決定)
-2. DBサーバのPrimaryでconfigure
-3. DBサーバのStandbyでconfigure (Primaryからのreplication開始)
-4. APサーバ全てでconfigure (DBサーバへの接続)
-5. LBサーバでconfigure (APサーバへのリバースプロキシ設定)
+1. DBサーバ全てで`register_tag` (Primary / Standbyの決定)
+2. DBサーバのPrimaryで`configure`
+3. DBサーバのStandbyで`configure` (Primaryからのreplication開始)
+4. APサーバ全てで`configure` (DBサーバへの接続)
+5. LBサーバで`configure` (APサーバへのリバースプロキシ設定)
 
 ```
 configure:
@@ -115,7 +115,7 @@ Tasks/Operations
 共通
 ------------
 どのOperationにも記載できる共通パラメータです。
-前項で示したDefault以下で指定することもできます。
+前項で示した`default`以下で指定することもできます。
 
 key      | required | type         | value                         | 備考
 ---------| -------- | --------     | ----------------------------- | ------------
@@ -134,7 +134,7 @@ timeout  | false    | 数値         | タイムアウトまでの秒数        
 chef operation
 ------------
 berkshelf, chefを用いて`run_list`で指定したrole, recipeの実行を行います。
-task.ymlと同一ディレクトリにあるsite-cookbooks, cookbooksからrecipeの検索を行います。
+task.ymlと同一ディレクトリにある`site-cookbooks`, `cookbooks`からrecipeの検索を行います。
 
 key      | required | type   | value                         | 備考
 ---------| -------- | ------ | ----------------------------- | ------------
