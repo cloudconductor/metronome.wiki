@@ -186,7 +186,7 @@ service, tagは [consul event](https://www.consul.io/docs/agent/http/event.html)
 consul-kvs operation
 ---------------
 consulのKVSに対する読み込み／書き込み／削除を行います。
-getで読み込まれた値はvariablesに定義したのと同様の扱いになるため、後続の処理で`{{XXX}}`として参照が可能です。
+getで読み込まれた値は`variables`に定義したのと同様の扱いになるため、後続の処理で`{{XXX}}`として参照が可能です。
 
 key       | required | type         | value                         | 備考
 --------- | -------- | --------     | ----------------------------- | ------------
