@@ -28,7 +28,7 @@ key                             | value
 {{config.service-manager}}      | service operationで使用されるサービス管理ツールの種類(init / systemd)
 {{config.role}}                 | 対象インスタンスのロール(カンマ区切り)
 {{config.files}}                | スケジュール定義用YAMLのリスト
-{{config.skippable}}            | 誰も実行しないタスクが発生した場合にスキップするか否か
+{{config.skippable}}            | 誰も実行しないタスクが発生した場合にスキップするか否か（skipppableがfalseの場合は一定時間待機した後にタスクが失敗する）
 {{config.debug}}                | デバッグの有効／無効
 
 
