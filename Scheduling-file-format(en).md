@@ -74,8 +74,8 @@ This section contains order of tasks over all servers when consul has received e
 If metronome has multiple scheduling files with `files` configuration, execute task according to the ascending order of priority number in this section.
 
 ### ex.
-When consul cluster has received event `configure`, metronome will execute tasks in following order that contains `events`.
-This section contains order of tasks without actual command on each server. A task that contains actual command will be describe next `Tasks` section.
+When consul cluster has received event `configure`, metronome will execute tasks in following order that is contained in `events`.
+This section contains order of tasks without actual command on each server. A task that includes actual command will be describe next `Tasks` section.
 
 1. Execute `register_tag` task on all database servers to decide primary or standby
 2. Execute `configure` task on primary database server
