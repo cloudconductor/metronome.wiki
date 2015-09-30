@@ -1,9 +1,9 @@
 How to setup metronome
 --------------------
 ### Download
-Download metronome from below URL to /opt directory or somewhere.
+Download metronome from below URL to /opt/metronome or somewhere.
 
-* Linux: http://example.com/download/metronome/v0.1/metronome
+* Linux: http://download.cloudconductor.org/tools/metronome-0.1.0
 
 ### Install
 Install metronome as service by following command.
