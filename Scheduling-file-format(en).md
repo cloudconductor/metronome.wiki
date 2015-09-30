@@ -1,4 +1,9 @@
 Following sections describe specification of scheduling YAML.
+This section use below example YAML that is used in following system.
+
+* Load balancer x 1
+* Appilcation server(Tomcat) x 1
+* Database server(postgresql) x 2(include one read-replica)
 
 Example: https://raw.githubusercontent.com/cloudconductor/metronome/master/examples/task.yml
 
@@ -69,7 +74,8 @@ This section contains order of tasks over all servers when consul has received e
 If metronome has multiple scheduling files with `files` configuration, execute task according to the ascending order of priority number in this section.
 
 ### ex.
-If you want to execute tasks in following order.
+When consul cluster has received event `configure`, metronome will execute tasks in following order that contains `events`.
+This section contains order of tasks without actual command on each server. A task that contains actual command will be describe next `Tasks` section.
 
 1. Execute `register_tag` task on all database servers to decide primary or standby
 2. Execute `configure` task on primary database server
