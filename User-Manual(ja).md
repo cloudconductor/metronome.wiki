@@ -1,9 +1,9 @@
 Metronomeの使用方法
 ------------------
 ### ダウンロード
-Metronome本体を以下のURLからダウンロードし、/optなどのディレクトリに配置してください。
+Metronome本体を以下のURLからダウンロードし、/opt/metronomeとして配置してください。
 
-* Linux: http://example.com/download/metronome/v0.1/metronome
+* Linux: http://download.cloudconductor.org/tools/metronome-0.1.0
 
 ### インストール
 以下のコマンドでMetronomeをサービスとしてインストールします。
