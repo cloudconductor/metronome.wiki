@@ -30,7 +30,7 @@ shell                | Path for shell command for execute operation(ex. /bin/sh)
 service-manager      | Service manager for service operation(ex. init / systemd)
 role                 | Comma delimited list of roles on this instance
 files                | Comma delimited list of paths to scheduling YAML
-skippable            | Skip task which isn't needed by anyone
+skippable            | Skip task which isn't needed by anyone. If skippable is false, it task will be fail after short timeout.
 debug                | Debug mode enabled
 
 ### Create scheduling file
