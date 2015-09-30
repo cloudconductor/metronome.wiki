@@ -7,6 +7,18 @@
 
 サンプル: https://raw.githubusercontent.com/cloudconductor/metronome/master/examples/task.yml
 
+スケジュール定義用YAMLに記述できるルート要素としては以下の5要素が存在します。
+
+要素名                           | 概要
+------------------------------- | ------------------
+Environments                    | 環境変数の設定
+Variables                       | 変数の設定
+Defaults                        | Tasks以下に定義するタスクのデフォルト値の定義
+Events                          | ノードをまたいだ実行順序の定義
+Tasks                           | 各ノードで実行されるコマンドを含むタスクの定義
+
+次項以降ではそれぞれの要素について個別に説明していきます。
+
 Environments
 ====================
 key: valueのマップ形式で記述し、環境変数に設定する値を定義します。
