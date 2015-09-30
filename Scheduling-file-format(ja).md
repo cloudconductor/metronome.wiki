@@ -1,4 +1,9 @@
 以下の項目ではスケジュール定義用YAMLファイルの仕様について記述します。
+なお、ここで使用するサンプルは以下の構成のシステムを想定したスケジュール定義YAMLファイルとなります。
+
+* ロードバランサー x 1台
+* アプリケーションサーバ(Tomcat) x 1台
+* データベースサーバ(postgresql) x 2台(内1台はread-replica)
 
 サンプル: https://raw.githubusercontent.com/cloudconductor/metronome/master/examples/task.yml
 
@@ -70,13 +75,15 @@ consulイベントを受信した際の処理の流れを記述します。実�
 設定ファイルの`files`においてスケジュール定義用YAMLが複数指定された場合、`priority`の数字が小さいものから順に実行を行います。
 
 ### 例
-以下の順番で処理を行います。
+Consul eventの`configure`を受信した場合、下記のように`events`以下に定義した`configure`部分が使用されます。
+ここではどのサーバで、どのタスクを実行するかが順に記述されており、下記の例では以下の順番で処理が行われます。
+タスクの定義については後述する次項のTasksを参照してください。
 
-1. DBサーバ全てで`register_tag` (Primary / Standbyの決定)
-2. DBサーバのPrimaryで`configure`
-3. DBサーバのStandbyで`configure` (Primaryからのreplication開始)
-4. APサーバ全てで`configure` (DBサーバへの接続)
-5. LBサーバで`configure` (APサーバへのリバースプロキシ設定)
+1. DBサーバ全てで`register_tag`タスクを実行 (Primary / Standbyの決定)
+2. DBサーバのPrimaryで`configure`タスクを実行
+3. DBサーバのStandbyで`configure`タスクを実行 (Primaryからのreplication開始)
+4. APサーバ全てで`configure`タスクを実行 (DBサーバへの接続)
+5. LBサーバで`configure`タスクを実行 (APサーバへのリバースプロキシ設定)
 
 ```
 configure:
