@@ -16,6 +16,8 @@ $ sudo /opt/metronome install
 ### Create configuration for metronome
 Create `/etc/metronome/config.yml` with your configuration.
 
+Example: https://raw.githubusercontent.com/cloudconductor/metronome/master/examples/config.yml
+
 key                  | value
 -------------------- | ------------------
 token                | ACL token for consul
