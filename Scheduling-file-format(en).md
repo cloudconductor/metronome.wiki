@@ -7,6 +7,18 @@ This section use below example YAML that is used in following system.
 
 Example: https://raw.githubusercontent.com/cloudconductor/metronome/master/examples/task.yml
 
+Root nodes that is contained scheduling YAML are following 5 node.
+
+Node name                       | Description
+------------------------------- | ------------------
+Environments                    | Settings for environment variables
+Variables                       | Settings for local variables
+Defaults                        | Default settings for task that contains Tasks
+Events                          | Event order over all nodes in consul cluster
+Tasks                           | Task definition that contains actual command on each node
+
+Following sections describe individual node one by one.
+
 Environments
 ====================
 key: value structured variables that will be set as environment variable in metronome.
