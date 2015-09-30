@@ -16,6 +16,8 @@ $ sudo /opt/metronome install
 ### Metronome用の設定ファイルを作成
 環境に合わせて `/etc/metronome/config.yml`を作成します。
 
+サンプル：https://raw.githubusercontent.com/cloudconductor/metronome/master/examples/config.yml
+
 key                  | value
 -------------------- | ------------------
 token                | ConsulのACLトークン
